@@ -29,3 +29,5 @@ src/
 
 Lee [CONTRIBUTING.md](./CONTRIBUTING.md) antes de abrir un PR. Todos los PRs son
 revisados automáticamente por PR Guardian.
+
+<!-- demo run -->
